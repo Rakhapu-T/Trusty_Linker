@@ -1,6 +1,154 @@
 {
   "recentFiles": [
     {
+      "basename": "Modular HPPC Test System for Drone LiPo Batteries",
+      "path": "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md"
+    },
+    {
+      "basename": "The Art of Electronics",
+      "path": "MSC/Books/The Art of Electronics.pdf"
+    },
+    {
+      "basename": "Battery Management Systems, Volume 1_ Battery Modeling",
+      "path": "MSC/Books/Battery Management Systems, Volume 1_ Battery Modeling.pdf"
+    },
+    {
+      "basename": "Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S)",
+      "path": "MSC/Books/Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S).pdf"
+    },
+    {
+      "basename": "Kalman Filter from the Ground Up",
+      "path": "MSC/Books/Kalman Filter from the Ground Up.pdf"
+    },
+    {
+      "basename": "Untitled",
+      "path": "Untitled.md"
+    },
+    {
+      "basename": "Modular HPPC Test System for Drone LiPo Batteries",
+      "path": "file:/home/tohlang/Downloads/Modular HPPC Test System for Drone LiPo Batteries.md"
+    },
+    {
+      "basename": "ROS2",
+      "path": "MSC/ROS2/ROS2.md"
+    },
+    {
+      "basename": "Creating Desktop Icons on Linux (Ubuntu + Arch)",
+      "path": "LINKER/Creating Desktop Icons on Linux (Ubuntu + Arch).md"
+    },
+    {
+      "basename": "DroneBridge",
+      "path": "MSC/Flight Controller/DroneBridge.md"
+    },
+    {
+      "basename": "BDshot",
+      "path": "MSC/Flight Controller/BDshot.md"
+    },
+    {
+      "basename": "Parameters_identification_of_equivalent",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Parameters_identification_of_equivalent.pdf"
+    },
+    {
+      "basename": "State_of_Charge_Estimation_of_Lithium_Io",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/State_of_Charge_Estimation_of_Lithium_Io.pdf"
+    },
+    {
+      "basename": "State_of_charge_estimation_of_a_Li_ion_b",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/State_of_charge_estimation_of_a_Li_ion_b.pdf"
+    },
+    {
+      "basename": "Research_on_SOC_estimation_of_residual_p",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Research_on_SOC_estimation_of_residual_p.pdf"
+    },
+    {
+      "basename": "Parameter_Estimation_of_Lithium_ion_Batt",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Parameter_Estimation_of_Lithium_ion_Batt.pdf"
+    },
+    {
+      "basename": "Online_SoC_Estimation_of_Lithium_Ion_Bat",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Online_SoC_Estimation_of_Lithium_Ion_Bat.pdf"
+    },
+    {
+      "basename": "Online_method_for_identifying_Thevenin_m",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Online_method_for_identifying_Thevenin_m.pdf"
+    },
+    {
+      "basename": "Lithium_ion_battery_state_of_charge_esti",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Lithium_ion_battery_state_of_charge_esti.pdf"
+    },
+    {
+      "basename": "Estimation_of_State_of_Charge_for_Lithiu",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Estimation_of_State_of_Charge_for_Lithiu.pdf"
+    },
+    {
+      "basename": "Estimation_of_lithium_ion_battery_state",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Estimation_of_lithium_ion_battery_state.pdf"
+    },
+    {
+      "basename": "Comparison_Study_on_the_Battery_SoC_Esti",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Comparison_Study_on_the_Battery_SoC_Esti.pdf"
+    },
+    {
+      "basename": "Battery_state_of_the_charge_estimation_u",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/Battery_state_of_the_charge_estimation_u.pdf"
+    },
+    {
+      "basename": "A_parameter_adaptive_method_for_state_of",
+      "path": "MSC/Literature/Battery_papers/Additional Battery Papers/A_parameter_adaptive_method_for_state_of.pdf"
+    },
+    {
+      "basename": "Parameters_identification_of_equivalent",
+      "path": "MSC/Literature/Battery_papers/Parameters_identification_of_equivalent.pdf"
+    },
+    {
+      "basename": "PowerSupplyArchitecturesforDrones-AReview",
+      "path": "MSC/Literature/Battery_papers/PowerSupplyArchitecturesforDrones-AReview.pdf"
+    },
+    {
+      "basename": "Sai25b",
+      "path": "MSC/Literature/Battery_papers/Sai25b.pdf"
+    },
+    {
+      "basename": "rsfs.2016.0088",
+      "path": "MSC/Literature/Battery_papers/rsfs.2016.0088.pdf"
+    },
+    {
+      "basename": "Modeling_Energy_Consumption_of_Small_Drones_for_Swarm_Missions",
+      "path": "MSC/Literature/Battery_papers/Modeling_Energy_Consumption_of_Small_Drones_for_Swarm_Missions.pdf"
+    },
+    {
+      "basename": "Iterative_Planning_for_Multi-Agent_Systems_An_Application_in_Energy-Aware_UAV-UGV_Cooperative_Task_Site_Assignments",
+      "path": "MSC/Literature/Battery_papers/Iterative_Planning_for_Multi-Agent_Systems_An_Application_in_Energy-Aware_UAV-UGV_Cooperative_Task_Site_Assignments.pdf"
+    },
+    {
+      "basename": "Energy-Efficient_UAV_Trajectory_Generation_Based_on_System-Level_Modeling_of_Multi-Physical_Dynamics",
+      "path": "MSC/Literature/Battery_papers/Energy-Efficient_UAV_Trajectory_Generation_Based_on_System-Level_Modeling_of_Multi-Physical_Dynamics.pdf"
+    },
+    {
+      "basename": "dfd",
+      "path": "MSC/Literature/Battery_papers/dfd.pdf"
+    },
+    {
+      "basename": "Comprehensive_Energy_Consumption_Model_for_Unmanned_Aerial_Vehicles_Based_on_Empirical_Studies_of_Battery_Performance",
+      "path": "MSC/Literature/Battery_papers/Comprehensive_Energy_Consumption_Model_for_Unmanned_Aerial_Vehicles_Based_on_Empirical_Studies_of_Battery_Performance.pdf"
+    },
+    {
+      "basename": "Characteristics_Evaluation_of_14_Battery_Equivalent_Circuit_Models",
+      "path": "MSC/Literature/Battery_papers/Characteristics_Evaluation_of_14_Battery_Equivalent_Circuit_Models.pdf"
+    },
+    {
+      "basename": "Battery_Testing_and_Discharge_Model_Validation_for",
+      "path": "MSC/Literature/Battery_papers/Battery_Testing_and_Discharge_Model_Validation_for.pdf"
+    },
+    {
+      "basename": "2109.04741v3",
+      "path": "MSC/Literature/Battery_papers/2109.04741v3.pdf"
+    },
+    {
+      "basename": "8+511-Final+Manuscript",
+      "path": "MSC/Literature/Battery_papers/8+511-Final+Manuscript.pdf"
+    },
+    {
       "basename": "2026-11-21",
       "path": "Daily Objectives/2026-11-21.md"
     },
@@ -13,28 +161,8 @@
       "path": "LINKER/recipes/Recipe List.md"
     },
     {
-      "basename": "Characteristics_Evaluation_of_14_Battery_Equivalent_Circuit_Models",
-      "path": "MSC/Literature/Battery_papers/Characteristics_Evaluation_of_14_Battery_Equivalent_Circuit_Models.pdf"
-    },
-    {
-      "basename": "Battery_Testing_and_Discharge_Model_Validation_for",
-      "path": "MSC/Literature/Battery_papers/Battery_Testing_and_Discharge_Model_Validation_for.pdf"
-    },
-    {
       "basename": "aerospace-11-00016-v2",
       "path": "MSC/Literature/Battery_papers/aerospace-11-00016-v2.pdf"
-    },
-    {
-      "basename": "2109.04741v3",
-      "path": "MSC/Literature/Battery_papers/2109.04741v3.pdf"
-    },
-    {
-      "basename": "8+511-Final+Manuscript",
-      "path": "MSC/Literature/Battery_papers/8+511-Final+Manuscript.pdf"
-    },
-    {
-      "basename": "Untitled",
-      "path": "Untitled.md"
     },
     {
       "basename": "Obsidian",
@@ -57,16 +185,8 @@
       "path": "MSC/Literature/Control Literature Review.md"
     },
     {
-      "basename": "Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S)",
-      "path": "MSC/Literature/Books/Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S).pdf"
-    },
-    {
       "basename": "Matlab",
       "path": "LINKER/Matlab.md"
-    },
-    {
-      "basename": "Creating Desktop Icons on Linux (Ubuntu + Arch)",
-      "path": "LINKER/Creating Desktop Icons on Linux (Ubuntu + Arch).md"
     },
     {
       "basename": "🚀 Git Cheatsheet",
@@ -79,122 +199,6 @@
     {
       "basename": "2026-02-23",
       "path": "Daily Objectives/Completed/2026-02-23.md"
-    },
-    {
-      "basename": "Software",
-      "path": "LINKER/Software.md"
-    },
-    {
-      "basename": "Tuna Rice",
-      "path": "LINKER/recipes/Tuna Rice.md"
-    },
-    {
-      "basename": "1-s2.0-S1270963820306775-main",
-      "path": "MSC/Literature/Control Papers/1-s2.0-S1270963820306775-main.pdf"
-    },
-    {
-      "basename": "Modeling_simulation_and_control_study_for_the_quad-copter_UAV",
-      "path": "MSC/Literature/Control Papers/Modeling_simulation_and_control_study_for_the_quad-copter_UAV.pdf"
-    },
-    {
-      "basename": "FULLTEXT01",
-      "path": "MSC/Literature/Control Papers/FULLTEXT01.pdf"
-    },
-    {
-      "basename": "eth-7387-01",
-      "path": "MSC/Literature/Control Papers/eth-7387-01.pdf"
-    },
-    {
-      "basename": "Cheng_Paper",
-      "path": "MSC/Literature/Control Papers/Cheng_Paper.md"
-    },
-    {
-      "basename": "Attitude_and_Altitude_Tracking_Controller_for_Quadcopter_Dynamical_Systems",
-      "path": "MSC/Literature/Control Papers/Attitude_and_Altitude_Tracking_Controller_for_Quadcopter_Dynamical_Systems.pdf"
-    },
-    {
-      "basename": "Abstract and Applied Analysis - 2014 - Zhang - A Survey of Modelling and Identification of Quadrotor Robot",
-      "path": "MSC/Literature/Control Papers/Abstract and Applied Analysis - 2014 - Zhang - A Survey of Modelling and Identification of Quadrotor Robot.pdf"
-    },
-    {
-      "basename": "Px4 Shells",
-      "path": "MSC/Flight Controller/Px4 Shells.md"
-    },
-    {
-      "basename": "README",
-      "path": "file:/home/tohlang/Projects/eee2047S/notebooks_2026/README.md"
-    },
-    {
-      "basename": "plagiarism_report",
-      "path": "file:/home/tohlang/Downloads/submissions/plagiarism_report.md"
-    },
-    {
-      "basename": "System Design (New)",
-      "path": "MSC/System Design (New).md"
-    },
-    {
-      "basename": "System Design (OLD)",
-      "path": "MSC/System Design (OLD).md"
-    },
-    {
-      "basename": "ROS2 Commands",
-      "path": "MSC/ROS2/ROS2 Commands.md"
-    },
-    {
-      "basename": "ROS2 - checkpoints",
-      "path": "MSC/ROS2/ROS2 - checkpoints.md"
-    },
-    {
-      "basename": "PTX4",
-      "path": "MSC/ROS2/PTX4.md"
-    },
-    {
-      "basename": "Gazebo",
-      "path": "MSC/ROS2/Gazebo.md"
-    },
-    {
-      "basename": "Project Plan",
-      "path": "MMRU/Project Plan.md"
-    },
-    {
-      "basename": "Youtube",
-      "path": "LINKER/Youtube.md"
-    },
-    {
-      "basename": "kakute_h7_px4_console_guide",
-      "path": "file:/home/tohlang/Downloads/kakute_h7_px4_console_guide.md"
-    },
-    {
-      "basename": "README Creating Desktop Icons on Linux (Ubuntu)(1)",
-      "path": "file:/home/tohlang/Downloads/README Creating Desktop Icons on Linux (Ubuntu)(1).md"
-    },
-    {
-      "basename": "README Creating Desktop Icons on Linux (Ubuntu)",
-      "path": "file:/home/tohlang/Downloads/README Creating Desktop Icons on Linux (Ubuntu).md"
-    },
-    {
-      "basename": "Weekly Meetings",
-      "path": "MSC/Weekly Meetings.md"
-    },
-    {
-      "basename": "Robot Arm Kinematics",
-      "path": "MSC/Robotics/Robot Arm Kinematics.md"
-    },
-    {
-      "basename": "Robotics course - Formula Sheet",
-      "path": "MSC/Robotics/Robotics course - Formula Sheet.md"
-    },
-    {
-      "basename": "BDshot",
-      "path": "MSC/Flight Controller/BDshot.md"
-    },
-    {
-      "basename": "DroneBridge",
-      "path": "MSC/Flight Controller/DroneBridge.md"
-    },
-    {
-      "basename": "MAVLINK",
-      "path": "MSC/Flight Controller/MAVLINK.md"
     }
   ],
   "omittedPaths": [],
