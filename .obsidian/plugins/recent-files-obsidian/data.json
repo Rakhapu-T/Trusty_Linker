@@ -1,16 +1,24 @@
 {
   "recentFiles": [
     {
-      "basename": "Modular HPPC Test System for Drone LiPo Batteries",
-      "path": "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md"
-    },
-    {
       "basename": "The Art of Electronics",
       "path": "MSC/Books/The Art of Electronics.pdf"
     },
     {
+      "basename": "Battery Management Systems, Volume II _ Equivalent Circuit",
+      "path": "MSC/Books/Battery Management Systems, Volume II _ Equivalent Circuit.pdf"
+    },
+    {
       "basename": "Battery Management Systems, Volume 1_ Battery Modeling",
       "path": "MSC/Books/Battery Management Systems, Volume 1_ Battery Modeling.pdf"
+    },
+    {
+      "basename": "slaa867a",
+      "path": "MSC/Battery/slaa867a.pdf"
+    },
+    {
+      "basename": "Modular HPPC Test System for Drone LiPo Batteries",
+      "path": "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md"
     },
     {
       "basename": "Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S)",
@@ -191,14 +199,6 @@
     {
       "basename": "🚀 Git Cheatsheet",
       "path": "LINKER/🚀 Git Cheatsheet.md"
-    },
-    {
-      "basename": "2026-02-24",
-      "path": "Daily Objectives/Completed/2026-02-24.md"
-    },
-    {
-      "basename": "2026-02-23",
-      "path": "Daily Objectives/Completed/2026-02-23.md"
     }
   ],
   "omittedPaths": [],

@@ -123,14 +123,12 @@
             "id": "8fcf36128925c028",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md",
-                "mode": "source",
-                "source": false
+                "file": "MSC/Books/The Art of Electronics.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Modular HPPC Test System for Drone LiPo Batteries"
+              "icon": "lucide-file-text",
+              "title": "The Art of Electronics"
             }
           }
         ],
@@ -358,14 +356,14 @@
   },
   "active": "8fcf36128925c028",
   "lastOpenFiles": [
-    "MSC/Battery/charge_channel_high_side_current_source.svg",
-    "MSC/Battery/slaa867a.pdf",
-    "MSC/Books/The Art of Electronics.pdf",
+    "MSC/Books/Battery Management Systems, Volume II _ Equivalent Circuit.pdf",
     "MSC/Books/Battery Management Systems, Volume 1_ Battery Modeling.pdf",
+    "MSC/Battery/slaa867a.pdf",
     "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md",
+    "MSC/Battery/charge_channel_high_side_current_source.svg",
+    "MSC/Books/The Art of Electronics.pdf",
     "MSC/Books/Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S).pdf",
     "MSC/Books/Kalman Filter from the Ground Up.pdf",
-    "MSC/Books/Battery Management Systems, Volume II _ Equivalent Circuit.pdf",
     "Figures/Tab 1 widget.png",
     "Untitled.md",
     "file:/home/tohlang/Downloads/Modular HPPC Test System for Drone LiPo Batteries.md",
@@ -402,7 +400,6 @@
     "Figures/MAVLINK.png",
     "Figures/p1-Quadrotor_Illustration.png",
     "Figures/Differenctially_Steered_Bot.png",
-    "Figures/System_Architecture.png",
-    "2026-05-27_18-27-24.png"
+    "Figures/System_Architecture.png"
   ]
 }
