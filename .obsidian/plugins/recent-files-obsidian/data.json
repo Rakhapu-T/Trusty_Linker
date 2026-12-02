@@ -1,16 +1,44 @@
 {
   "recentFiles": [
     {
+      "basename": "README",
+      "path": "MSC/Battery/HPPC_Test_Circuitry/LM358/README.md"
+    },
+    {
+      "basename": "The Circuit Designer’s Companion. (Wilson, Peter) (z-lib.org)",
+      "path": "MSC/Books/The Circuit Designer’s Companion. (Wilson, Peter) (z-lib.org).pdf"
+    },
+    {
       "basename": "The Art of Electronics",
       "path": "MSC/Books/The Art of Electronics.pdf"
+    },
+    {
+      "basename": "Battery Management Systems, Volume 1_ Battery Modeling",
+      "path": "MSC/Books/Battery Management Systems, Volume 1_ Battery Modeling.pdf"
     },
     {
       "basename": "Battery Management Systems, Volume II _ Equivalent Circuit",
       "path": "MSC/Books/Battery Management Systems, Volume II _ Equivalent Circuit.pdf"
     },
     {
-      "basename": "Battery Management Systems, Volume 1_ Battery Modeling",
-      "path": "MSC/Books/Battery Management Systems, Volume 1_ Battery Modeling.pdf"
+      "basename": "Electronic Devices by Floyd, Thomas L (z-lib.org)",
+      "path": "MSC/Books/Electronic Devices by Floyd, Thomas L (z-lib.org).pdf"
+    },
+    {
+      "basename": "Kalman Filter from the Ground Up",
+      "path": "MSC/Books/Kalman Filter from the Ground Up.pdf"
+    },
+    {
+      "basename": "Operational Amplifiers Theory and Design (Johan Huijsing (auth.)) (z-lib.org)",
+      "path": "MSC/Books/Operational Amplifiers Theory and Design (Johan Huijsing (auth.)) (z-lib.org).pdf"
+    },
+    {
+      "basename": "Principles of Analog Electronics (Saggio, Giovanni) (z-lib.org)",
+      "path": "MSC/Books/Principles of Analog Electronics (Saggio, Giovanni) (z-lib.org).pdf"
+    },
+    {
+      "basename": "Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S)",
+      "path": "MSC/Books/Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S).pdf"
     },
     {
       "basename": "slaa867a",
@@ -19,14 +47,6 @@
     {
       "basename": "Modular HPPC Test System for Drone LiPo Batteries",
       "path": "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md"
-    },
-    {
-      "basename": "Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S)",
-      "path": "MSC/Books/Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S).pdf"
-    },
-    {
-      "basename": "Kalman Filter from the Ground Up",
-      "path": "MSC/Books/Kalman Filter from the Ground Up.pdf"
     },
     {
       "basename": "Untitled",
@@ -179,26 +199,6 @@
     {
       "basename": "Battery Literature review",
       "path": "MSC/Literature/Battery Literature review.md"
-    },
-    {
-      "basename": "Theory",
-      "path": "MSC/Literature/Theory.md"
-    },
-    {
-      "basename": "QuadCopter Control",
-      "path": "MSC/Literature/QuadCopter Control.md"
-    },
-    {
-      "basename": "Control Literature Review",
-      "path": "MSC/Literature/Control Literature Review.md"
-    },
-    {
-      "basename": "Matlab",
-      "path": "LINKER/Matlab.md"
-    },
-    {
-      "basename": "🚀 Git Cheatsheet",
-      "path": "LINKER/🚀 Git Cheatsheet.md"
     }
   ],
   "omittedPaths": [],

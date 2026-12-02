@@ -123,12 +123,14 @@
             "id": "8fcf36128925c028",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "MSC/Books/The Art of Electronics.pdf"
+                "file": "MSC/Battery/HPPC_Test_Circuitry/LM358/README.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "The Art of Electronics"
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ],
@@ -356,25 +358,27 @@
   },
   "active": "8fcf36128925c028",
   "lastOpenFiles": [
-    "MSC/Books/Battery Management Systems, Volume II _ Equivalent Circuit.pdf",
+    "MSC/Battery/HPPC_Test_Circuitry/lm358.mod",
+    "MSC/Battery/HPPC_Test_Circuitry/lm358.asy",
+    "MSC/Books/The Circuit Designer’s Companion. (Wilson, Peter) (z-lib.org).pdf",
+    "MSC/Battery/HPPC_Test_Circuitry/LM358/lm358.mod",
+    "MSC/Battery/HPPC_Test_Circuitry/LM358/lm358.asy",
+    "MSC/Battery/HPPC_Test_Circuitry/LM358/README.md",
+    "MSC/Battery/HPPC_Test_Circuitry/LM358",
+    "MSC/Books/The Art of Electronics.pdf",
     "MSC/Books/Battery Management Systems, Volume 1_ Battery Modeling.pdf",
-    "MSC/Battery/slaa867a.pdf",
+    "MSC/Books/Battery Management Systems, Volume II _ Equivalent Circuit.pdf",
+    "MSC/Books/Electronic Devices by Floyd, Thomas L (z-lib.org).pdf",
+    "MSC/Books/Kalman Filter from the Ground Up.pdf",
     "MSC/Battery/Modular HPPC Test System for Drone LiPo Batteries.md",
     "MSC/Battery/charge_channel_high_side_current_source.svg",
-    "MSC/Books/The Art of Electronics.pdf",
-    "MSC/Books/Principles of Electric Machines and Power Electronics, 3rd Edition (EEE2044S).pdf",
-    "MSC/Books/Kalman Filter from the Ground Up.pdf",
     "Figures/Tab 1 widget.png",
     "Untitled.md",
     "file:/home/tohlang/Downloads/Modular HPPC Test System for Drone LiPo Batteries.md",
-    "MSC/Battery",
     "MSC/ROS2/ROS2.md",
     "LINKER/Creating Desktop Icons on Linux (Ubuntu + Arch).md",
     "MSC/Flight Controller/DroneBridge.md",
     "MSC/Flight Controller/BDshot.md",
-    "MSC/Literature/Battery_papers/Additional Battery Papers/Parameters_identification_of_equivalent.pdf",
-    "MSC/Literature/Battery_papers/Additional Battery Papers/State_of_Charge_Estimation_of_Lithium_Io.pdf",
-    "MSC/Literature/Battery_papers/Additional Battery Papers/State_of_charge_estimation_of_a_Li_ion_b.pdf",
     "Daily Objectives/2026-11-21.md",
     "Daily Objectives/2026-11-16.md",
     "LINKER/recipes/Recipe List.md",
@@ -392,7 +396,6 @@
     "LINKER/recipes/Tuna Rice.md",
     "Neovim.md",
     "LINUX/System Setup/C++.md",
-    "LINUX/System Setup/gh.md",
     "MSC/Literature/Papers/Papersummary.png",
     "Figures/DroneBridge_ESP_Overview.png",
     "Figures/System Design.png",
